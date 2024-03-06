@@ -1,0 +1,22 @@
+Binary Search
+-Suatu studi kasus untuk mencari suatu kata dalam suatu dictionary atau suatu kamus, kata tersebut diawali dengan huruf k hal yang bisa dilakukan di sini adalah memulai pencarian dari halaman pertama dari kamus tersebut dimana akan terus membalik setiap halamannya satu persatu mulai dari halaman paling awal sampai menemukan kata yang dicari tetapi untuk kasus ini, bisa memahami bahwa yang namanya kamus itu akan menyimpan sekumpulan kata secara terurut dalam urutan alfabet dan huruf k itu atau kata yang diawali dengan huruf k tersebut tidak mungkin berada pada bagian awal dari kamus jadi kemungkinan besar akan memulai pencarian di bagian tengah kamus karena huruf k itu berada di bagian tengah dari rangkaian huruf alfabet.
+- Kasus pencarian kata dalam suatu kamus yang sedang dihadapi ini ini bisa dikenal sebagai source problem atau searching problem atau masalah pencarian. Salah satu solusi yang bisa digunakan disini adalah dengan menggunakan binary search, binary search ini sendiri merupakan suatu algoritma atau algorithms dimana inputan dari algoritma ini adalah suatu list yang terdiri dari sejumlah elemen yang terurut untuk kasus ini elemen terurut yang berupa kata-kata yang terurut secara alfabetik. Ketika elemen yang mau dicari berada dalam list terurut tadi maka binary search akan mengembalikan posisi dari kata tadi, tetapi kalau kata yang dicari tidak ditemukan maka binary search akan mengembalikan nilai kosong.
+
+A Simple Seacrh (Problem) Example
+- Semisal kita berpikir angka 1-100 dan mencoba untuk menebak angka yang ada dipikiran dengan tebakan sesedikit mungkin untuk setiap tebakan yang diberikan akan diberi tau apakah tebakan tadi terlalu kecil, terlalu tinggi, atau tepat.
+
+Simple Seacrh Way
+- Semisal saja menebak 1,2,3,4,dst, semisal saja mulai menjawab 1 lalu karena angkanya terlalu rendah maka saya akan menjawab 2 disini saya akan mengeliminasi 2 angka dan tersisa 98 angka proses ini berlangsung dari angka terkecil hingga angka yang dicari algoritma semacam ini dikenal dengan istilah simple search.
+
+A Better Way to Seacrh (Binary Seacrh)
+-Cara yang lebih baik untuk memecahkan masalah dengan binary search dimulai dari angka 50, dimana angka 50 angka tengahnya dan ketika menebak 50 dan dibilang sebagai too low sudah mengeliminasi sebanyak 50 langkah tebakan kedua yaitu nilai tengah dari 50-100 yaitu 75 dan responnya too high atau terlalu tinggi atau dikatakan salah walaupun tebakan kedua salah sudah mengeliminasi setengah dari sisa angka yang ada dengan menggunakan binary search kita selalu menebak angka diposisi tengah dan kita akan selalu mengeliminasi setengah dari jumlah angka yang tersisa setiap kali kita melakukan tebakan angka berikutnya adalah 63 karena 63 adalah nilai tengah 50-75. 63 masih too high lakukan terus sampai tebakan 57.
+
+Binary Seacrh Performance Explained
+- Binary seacrh adalah bagian pertama dalam algoritma yang sudah dipelajari dan ini merupakan detail dari berapa banyak angka yang dapat di eliminasi  setiap kali melakukan tebakan. karena jumlah angkanya 100, pada tebakan pertama kita sudah mengeliminasi sebanyak 50 angka,  tebakan kedua kita sudah mengeliminasi sebanyak 25 angka, tebakan berikutnya kita mengeliminasi 13 angka, tebakan selanjutnya lagi kita mengeliminasi 7 angka, tebakan berikutnya kita mengeliminasi 4 angka, tebakan berikutnya lagi kita mengeliminasi 2 angka, hingga tebakan terakhir ditemukan.
+
+Binary Seacrh Performance Explained
+- Binary seacrh adalah bagian pertama dalam algoritma yang sudah di pelajari dan ini merupakan detail dari berapa banyak angka yang dapat di eliminasi  setiap kali melakukan tebakan. karena jumlah angkanya 100, pada tebakan pertama sudah mengeliminasi sebanyak 50 angka,  tebakan kedua mengeliminasi sebanyak 25 angka, tebakan berikutnya mengeliminasi 13 angka, tebakan selanjutnya mengeliminasi 7 angka, tebakan berikutnya mengeliminasi 4 angka, tebakan berikutnya mengeliminasi 2 angka, hingga tebakan terakhir pasti akan menemukan.
+
+Binary Seacrh in Python
+- Menggunakan binary seacrh pada python harus menampung sejumlah nilai pada array. Dalam hal posisi index yang pertama adalah 0, posisi kedua memiliki index 1 dst. akan ada suatu fungsi dengan nama binary seacrh dan fungsi ini akan menerima 2 parameter, parameter pertama akan berupa sorted array atau sorted list dan parameter kedua berisi item yang akan dicari. Jika item yang terdapat dalam list tadi maka function ini akan mengembalikan posisi dari item tersebut dalam list setiap tahapan pencarian.
+
